@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="style.css"/>
+    <title>Digital Stop Watch</title>
+</head>
+<body>
+    <div class="container">
+        <div class="reset-button item">
+            <button onclick="resetStopwatch()">Reset</button>
+        </div>
+        <div id = "display"  class="counter item">00:00:00.000</div>
+        <div class="start-button item">
+            <button onclick="startStopwatch()">Start</button>
+        </div>
+        <div class="stop-button item">
+            <button onclick="stopStopwatch()">Stop</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
