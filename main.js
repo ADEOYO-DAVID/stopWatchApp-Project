@@ -12,19 +12,24 @@ function updateDisplay () {
 function startStopwatch() {
     if(!intervalId) {
         intervalId = setInterval(() => {
-            time += 10;
+            time += 100;
             updateDisplay();
-        }, 10);
+        }, 100);
+        startStopBtn.textContent = 'Stop';
+    } else {
+        clearInterval(intervalId);
+        intervalId = null;
+        startStopBtn.textContent = 'Start';
     }
-}
 
-function stopStopwatch() {
-    clearInterval(intervalId);
-    intervalId = null;
-}
+} 
 
 function resetStopwatch() {
-    stopStopwatch();
+    clearInterval(intervalId);
+    intervalId = null;
     time = 0;
     updateDisplay();
+    startStopBtn.textContent = 'Start';
 }
+
+startStopBtn.addEventListener('click', startStopwatch);
